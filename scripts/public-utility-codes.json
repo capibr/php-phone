@@ -1,0 +1,663 @@
+{
+    "retrieved": "2026-12-23",
+    "source": "https://www.gov.br/anatel/pt-br/regulado/numeracao/codigos-nacionais/servicos-de-utilidade-publica-e-de-emergencia",
+    "notes": "Códigos de acesso a Serviços de Utilidade Pública (Resolução Anatel 749/2022, arts. 13 and 14) as Anatel's page lists them (page last modified 2023-06-22): type emergency for the section Serviços Públicos de Emergência (112 and 911 are one row, mobile only), public_utility for Demais Serviços de Utilidade Pública and Serviços de Apoio ao STFC. A code written there with an extension (133+1, 135+8, 174+6, and the extension tables of 103, 105 and 106) is kept as the digits dialled together.",
+    "codes": [
+        {
+            "code": "100",
+            "type": "emergency"
+        },
+        {
+            "code": "102",
+            "type": "public_utility"
+        },
+        {
+            "code": "103",
+            "type": "public_utility"
+        },
+        {
+            "code": "10312",
+            "type": "public_utility"
+        },
+        {
+            "code": "10313",
+            "type": "public_utility"
+        },
+        {
+            "code": "10314",
+            "type": "public_utility"
+        },
+        {
+            "code": "10315",
+            "type": "public_utility"
+        },
+        {
+            "code": "10317",
+            "type": "public_utility"
+        },
+        {
+            "code": "10319",
+            "type": "public_utility"
+        },
+        {
+            "code": "10321",
+            "type": "public_utility"
+        },
+        {
+            "code": "10323",
+            "type": "public_utility"
+        },
+        {
+            "code": "10324",
+            "type": "public_utility"
+        },
+        {
+            "code": "10325",
+            "type": "public_utility"
+        },
+        {
+            "code": "10326",
+            "type": "public_utility"
+        },
+        {
+            "code": "10327",
+            "type": "public_utility"
+        },
+        {
+            "code": "10328",
+            "type": "public_utility"
+        },
+        {
+            "code": "10329",
+            "type": "public_utility"
+        },
+        {
+            "code": "10331",
+            "type": "public_utility"
+        },
+        {
+            "code": "10332",
+            "type": "public_utility"
+        },
+        {
+            "code": "10334",
+            "type": "public_utility"
+        },
+        {
+            "code": "10335",
+            "type": "public_utility"
+        },
+        {
+            "code": "10336",
+            "type": "public_utility"
+        },
+        {
+            "code": "10337",
+            "type": "public_utility"
+        },
+        {
+            "code": "10338",
+            "type": "public_utility"
+        },
+        {
+            "code": "10339",
+            "type": "public_utility"
+        },
+        {
+            "code": "10341",
+            "type": "public_utility"
+        },
+        {
+            "code": "10342",
+            "type": "public_utility"
+        },
+        {
+            "code": "10343",
+            "type": "public_utility"
+        },
+        {
+            "code": "10345",
+            "type": "public_utility"
+        },
+        {
+            "code": "10347",
+            "type": "public_utility"
+        },
+        {
+            "code": "10348",
+            "type": "public_utility"
+        },
+        {
+            "code": "10351",
+            "type": "public_utility"
+        },
+        {
+            "code": "10352",
+            "type": "public_utility"
+        },
+        {
+            "code": "10353",
+            "type": "public_utility"
+        },
+        {
+            "code": "10354",
+            "type": "public_utility"
+        },
+        {
+            "code": "10356",
+            "type": "public_utility"
+        },
+        {
+            "code": "10358",
+            "type": "public_utility"
+        },
+        {
+            "code": "10361",
+            "type": "public_utility"
+        },
+        {
+            "code": "10363",
+            "type": "public_utility"
+        },
+        {
+            "code": "10369",
+            "type": "public_utility"
+        },
+        {
+            "code": "10381",
+            "type": "public_utility"
+        },
+        {
+            "code": "10384",
+            "type": "public_utility"
+        },
+        {
+            "code": "10389",
+            "type": "public_utility"
+        },
+        {
+            "code": "10391",
+            "type": "public_utility"
+        },
+        {
+            "code": "10396",
+            "type": "public_utility"
+        },
+        {
+            "code": "10398",
+            "type": "public_utility"
+        },
+        {
+            "code": "104",
+            "type": "public_utility"
+        },
+        {
+            "code": "105",
+            "type": "public_utility"
+        },
+        {
+            "code": "1050",
+            "type": "public_utility"
+        },
+        {
+            "code": "1051",
+            "type": "public_utility"
+        },
+        {
+            "code": "1052",
+            "type": "public_utility"
+        },
+        {
+            "code": "1053",
+            "type": "public_utility"
+        },
+        {
+            "code": "1055",
+            "type": "public_utility"
+        },
+        {
+            "code": "1056",
+            "type": "public_utility"
+        },
+        {
+            "code": "1057",
+            "type": "public_utility"
+        },
+        {
+            "code": "1058",
+            "type": "public_utility"
+        },
+        {
+            "code": "1059",
+            "type": "public_utility"
+        },
+        {
+            "code": "106",
+            "type": "public_utility"
+        },
+        {
+            "code": "1060",
+            "type": "public_utility"
+        },
+        {
+            "code": "1061",
+            "type": "public_utility"
+        },
+        {
+            "code": "10610",
+            "type": "public_utility"
+        },
+        {
+            "code": "10611",
+            "type": "public_utility"
+        },
+        {
+            "code": "10612",
+            "type": "public_utility"
+        },
+        {
+            "code": "10613",
+            "type": "public_utility"
+        },
+        {
+            "code": "10615",
+            "type": "public_utility"
+        },
+        {
+            "code": "10616",
+            "type": "public_utility"
+        },
+        {
+            "code": "10617",
+            "type": "public_utility"
+        },
+        {
+            "code": "10618",
+            "type": "public_utility"
+        },
+        {
+            "code": "10620",
+            "type": "public_utility"
+        },
+        {
+            "code": "10621",
+            "type": "public_utility"
+        },
+        {
+            "code": "10624",
+            "type": "public_utility"
+        },
+        {
+            "code": "10625",
+            "type": "public_utility"
+        },
+        {
+            "code": "1063",
+            "type": "public_utility"
+        },
+        {
+            "code": "10630",
+            "type": "public_utility"
+        },
+        {
+            "code": "10631",
+            "type": "public_utility"
+        },
+        {
+            "code": "10633",
+            "type": "public_utility"
+        },
+        {
+            "code": "10637",
+            "type": "public_utility"
+        },
+        {
+            "code": "1064",
+            "type": "public_utility"
+        },
+        {
+            "code": "10643",
+            "type": "public_utility"
+        },
+        {
+            "code": "10647",
+            "type": "public_utility"
+        },
+        {
+            "code": "10648",
+            "type": "public_utility"
+        },
+        {
+            "code": "10649",
+            "type": "public_utility"
+        },
+        {
+            "code": "10650",
+            "type": "public_utility"
+        },
+        {
+            "code": "10651",
+            "type": "public_utility"
+        },
+        {
+            "code": "10652",
+            "type": "public_utility"
+        },
+        {
+            "code": "10653",
+            "type": "public_utility"
+        },
+        {
+            "code": "10655",
+            "type": "public_utility"
+        },
+        {
+            "code": "1066",
+            "type": "public_utility"
+        },
+        {
+            "code": "10660",
+            "type": "public_utility"
+        },
+        {
+            "code": "10661",
+            "type": "public_utility"
+        },
+        {
+            "code": "10666",
+            "type": "public_utility"
+        },
+        {
+            "code": "1067",
+            "type": "public_utility"
+        },
+        {
+            "code": "10671",
+            "type": "public_utility"
+        },
+        {
+            "code": "10673",
+            "type": "public_utility"
+        },
+        {
+            "code": "10677",
+            "type": "public_utility"
+        },
+        {
+            "code": "10685",
+            "type": "public_utility"
+        },
+        {
+            "code": "10686",
+            "type": "public_utility"
+        },
+        {
+            "code": "10687",
+            "type": "public_utility"
+        },
+        {
+            "code": "10688",
+            "type": "public_utility"
+        },
+        {
+            "code": "10691",
+            "type": "public_utility"
+        },
+        {
+            "code": "10693",
+            "type": "public_utility"
+        },
+        {
+            "code": "10695",
+            "type": "public_utility"
+        },
+        {
+            "code": "10699",
+            "type": "public_utility"
+        },
+        {
+            "code": "111",
+            "type": "emergency"
+        },
+        {
+            "code": "112",
+            "type": "emergency"
+        },
+        {
+            "code": "115",
+            "type": "public_utility"
+        },
+        {
+            "code": "116",
+            "type": "public_utility"
+        },
+        {
+            "code": "117",
+            "type": "public_utility"
+        },
+        {
+            "code": "118",
+            "type": "public_utility"
+        },
+        {
+            "code": "121",
+            "type": "public_utility"
+        },
+        {
+            "code": "123",
+            "type": "public_utility"
+        },
+        {
+            "code": "125",
+            "type": "emergency"
+        },
+        {
+            "code": "127",
+            "type": "public_utility"
+        },
+        {
+            "code": "128",
+            "type": "emergency"
+        },
+        {
+            "code": "129",
+            "type": "public_utility"
+        },
+        {
+            "code": "130",
+            "type": "public_utility"
+        },
+        {
+            "code": "132",
+            "type": "emergency"
+        },
+        {
+            "code": "1331",
+            "type": "public_utility"
+        },
+        {
+            "code": "1332",
+            "type": "public_utility"
+        },
+        {
+            "code": "134",
+            "type": "public_utility"
+        },
+        {
+            "code": "135",
+            "type": "public_utility"
+        },
+        {
+            "code": "1358",
+            "type": "public_utility"
+        },
+        {
+            "code": "136",
+            "type": "public_utility"
+        },
+        {
+            "code": "138",
+            "type": "public_utility"
+        },
+        {
+            "code": "142",
+            "type": "public_utility"
+        },
+        {
+            "code": "145",
+            "type": "public_utility"
+        },
+        {
+            "code": "146",
+            "type": "public_utility"
+        },
+        {
+            "code": "147",
+            "type": "public_utility"
+        },
+        {
+            "code": "148",
+            "type": "public_utility"
+        },
+        {
+            "code": "150",
+            "type": "public_utility"
+        },
+        {
+            "code": "151",
+            "type": "public_utility"
+        },
+        {
+            "code": "152",
+            "type": "public_utility"
+        },
+        {
+            "code": "153",
+            "type": "emergency"
+        },
+        {
+            "code": "154",
+            "type": "public_utility"
+        },
+        {
+            "code": "155",
+            "type": "public_utility"
+        },
+        {
+            "code": "156",
+            "type": "public_utility"
+        },
+        {
+            "code": "157",
+            "type": "public_utility"
+        },
+        {
+            "code": "158",
+            "type": "public_utility"
+        },
+        {
+            "code": "159",
+            "type": "public_utility"
+        },
+        {
+            "code": "160",
+            "type": "public_utility"
+        },
+        {
+            "code": "161",
+            "type": "public_utility"
+        },
+        {
+            "code": "162",
+            "type": "public_utility"
+        },
+        {
+            "code": "163",
+            "type": "public_utility"
+        },
+        {
+            "code": "164",
+            "type": "public_utility"
+        },
+        {
+            "code": "165",
+            "type": "public_utility"
+        },
+        {
+            "code": "166",
+            "type": "public_utility"
+        },
+        {
+            "code": "167",
+            "type": "public_utility"
+        },
+        {
+            "code": "168",
+            "type": "public_utility"
+        },
+        {
+            "code": "1746",
+            "type": "public_utility"
+        },
+        {
+            "code": "180",
+            "type": "emergency"
+        },
+        {
+            "code": "181",
+            "type": "emergency"
+        },
+        {
+            "code": "185",
+            "type": "emergency"
+        },
+        {
+            "code": "188",
+            "type": "emergency"
+        },
+        {
+            "code": "190",
+            "type": "emergency"
+        },
+        {
+            "code": "191",
+            "type": "emergency"
+        },
+        {
+            "code": "192",
+            "type": "emergency"
+        },
+        {
+            "code": "193",
+            "type": "emergency"
+        },
+        {
+            "code": "194",
+            "type": "emergency"
+        },
+        {
+            "code": "195",
+            "type": "emergency"
+        },
+        {
+            "code": "196",
+            "type": "emergency"
+        },
+        {
+            "code": "197",
+            "type": "emergency"
+        },
+        {
+            "code": "198",
+            "type": "emergency"
+        },
+        {
+            "code": "199",
+            "type": "emergency"
+        },
+        {
+            "code": "911",
+            "type": "emergency"
+        }
+    ]
+}
